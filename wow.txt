@@ -1,7 +1,0 @@
-2026-03-02
-
-So, I made a text editor, and it's not terrible, it's pretty bare bones,
-but it's not terrible. Other than that it's got no syntax
-highlighting or replacing shit, but... It's okay.
-
-:3
